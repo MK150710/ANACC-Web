@@ -71,5 +71,36 @@
    .links a:hover{color:var(--old)}
    .links a:hover::after{width:100%}
 
+/*---------buttons------------*/
+.btn{
+
+    display:inline-flex;align-items:center;justify-content: center;gap: 8px;
+    padding: 11px
+    22px;border-radius:var(--pill);font-weight:600;font-size: 14px;
+    border:1px solid
+    var(--line); background: transparent;color:var(--text);
+    font-family: inherit;cursor: pointer;
+    transition:transform var(--fast),background var(--fast),border-color var(--fast),box-shadow var(--fast);
+}
+.btn:hover{transform: translateY(-2px);}
+.btn:active{transform: translateY(0);}
+.btn.gold{
+
+    background:linear-gradient(135deg, var(--gold),var(--gold2));
+
+    color:#2a1a00;border-color: transparent;box-shadow: var(--shadow-gold);
+}
+.btn.gold:hover{box-shadow:0 12px 30px rgba(232,195,90,.32)}
+.btn.ghost{border-color:rgba(232,195,90,.45);background:rgba(255,255,255,.04)}
+.btn.ghost:hover{background:var(--gold-soft);border-color:var(--gold)}
+
+/*------------hero-----------------*/
+.hero{
+    display:grid;grid-template-columns: 1.05fr 1fr;
+    gap:48px;
+}
+.pill .live{
+    
+}
 </style>
 </html>
