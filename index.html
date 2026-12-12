@@ -375,5 +375,201 @@ footer{border-top:1px solid var(--line);padding:48px 0 28px;background:rgba(8,3,
             </div>
           </div>
         </div>
+         <!-- ANACC SANDBOX IDE v1.4 -->
+        <div class="ide-window">
+          <div class="ide-titlebar">
+            <div class="window-dots">
+              <span class="dot-red"></span>
+              <span class="dot-yellow"></span>
+              <span class="dot-green"></span>
+            </div>
+            <div class="ide-title">ANACC Sandbox IDE v1.4</div>
+            <div style="width: 42px;"></div>
+          </div>
+
+          <div class="ide-tabs" role="tablist">
+            <button class="ide-tab active" data-file="model.py">model.py</button>
+            <button class="ide-tab" data-file="contest.cpp">contest.cpp</button>
+            <button class="ide-tab" data-file="app.tsx">app.tsx</button>
+            <button class="ide-tab" data-file="main.rs">main.rs</button>
+          </div>
+
+          <div class="ide-code" id="ideCodeArea">
+<pre><span class="kw">import</span> torch
+<span class="kw">import</span> torch.nn <span class="kw">as</span> nn
+
+<span class="kw">class</span> <span class="cls">ANACCModel</span>(nn.Module):
+    <span class="kw">def</span> <span class="fn">__init__</span>(self, input_dim=<span class="num">128</span>, hidden_dim=<span class="num">256</span>):
+        <span class="fn">super</span>().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(input_dim, hidden_dim),
+            nn.ReLU(),
+            nn.Dropout(<span class="num">0.2</span>),
+            nn.Linear(hidden_dim, <span class="num">4</span>) <span class="cmt"># 4 Departments</span>
+        )
+        
+    <span class="kw">def</span> <span class="fn">forward</span>(self, x):
+        <span class="kw">return</span> self.net(x)
+
+<span class="cmt"># Training future tech leaders</span>
+model = <span class="cls">ANACCModel</span>()
+<span class="fn">print</span>(<span class="str">"Initialized AI Agent neural layer successfully."</span>)</pre>
+          </div>
+
+          <div class="ide-output" id="ideOutput">
+            &gt; Initialized AI Agent neural layer successfully.
+          </div>
+
+          <div class="ide-statusbar">
+            <div class="status-live">
+              <span class="status-dot">●</span>
+              <span id="ideEnvText">Environment: Python (AI &amp; ML)</span>
+            </div>
+            <button class="run-btn" id="runCodeBtn">▶ Run</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR CORE ENVIRONMENTS -->
+    <div class="envs-section">
+      <div class="container">
+        <div class="envs-box">
+          <div class="envs-title">Our Core Environments</div>
+          <div class="env-pills">
+            <span class="env-pill">PYTHON_AI</span>
+            <span class="env-pill">REACT_WEB</span>
+            <span class="env-pill">CPP_ALGO</span>
+            <span class="env-pill">FIGMA_UI</span>
+            <span class="env-pill">NODE_API</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOUNDATION & HUB / ABOUT ANACC -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>Foundation &amp; Hub</span>
+          </div>
+          <h2>About ANACC</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card">
+            <p>
+              ANACC (Amity Noida AI &amp; CS Club) brings together students passionate about programming, AI, product development, and creative design. We meet every Tuesday in zero period (senior computer lab) to collaborate, learn, and build. From hackathons to design sprints, from AI workshops to product pitches — we do it all.
+            </p>
+          </div>
+
+          <div class="card insta-card">
+            <div>
+              <span class="insta-badge">Instagram Portal</span>
+              <h3>Follow &amp; DM us for queries</h3>
+              <p>Stay updated on Tuesday zero-period sessions, workshops, and club announcements.</p>
+            </div>
+            <a href="https://instagram.com/amity_anacc" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Follow @amity_anacc
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE DIVISIONS / OUR DEPARTMENTS -->
+    <section id="departments">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>Core Divisions</span>
+          </div>
+          <h2>Our Departments</h2>
+          <p>
+            Six specialized teams working in synergy — from organizing events to writing code, designing graphics, and researching emerging tech.
+          </p>
+        </div>
+
+        <div class="dept-grid">
+          <!-- Department 1 -->
+          <div class="card dept-card">
+            <div class="dept-top">
+              <div class="dept-header">
+                <h3>Events/Activities</h3>
+                <span class="dept-tag">DIV_01</span>
+              </div>
+              <p>
+                Organizing flagship competitions, workshops, hackathons, and club-wide gatherings that bring the tech community alive.
+              </p>
+            </div>
+            <div class="dept-meta">
+              <div class="hod-info">
+                <div class="hod-avatar">?</div>
+                <div class="hod-text">
+                  <span class="hod-label">HOD</span>
+                  <span class="hod-name">—</span>
+                </div>
+              </div>
+              <div class="member-count">
+                <span class="member-num">0 Members</span>
+                <span class="member-dash">-</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Department 2 -->
+          <div class="card dept-card">
+            <div class="dept-top">
+              <div class="dept-header">
+                <h3>Product</h3>
+                <span class="dept-tag">DIV_02</span>
+              </div>
+              <p>
+                Product design, ideation sprints, rapid prototyping, and pitching ideas that solve real-world problems.
+              </p>
+            </div>
+            <div class="dept-meta">
+              <div class="hod-info">
+                <div class="hod-avatar">?</div>
+                <div class="hod-text">
+                  <span class="hod-label">HOD</span>
+                  <span class="hod-name">—</span>
+                </div>
+              </div>
+              <div class="member-count">
+                <span class="member-num">0 Members</span>
+                <span class="member-dash">-</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Department 3 -->
+          <div class="card dept-card">
+            <div class="dept-top">
+              <div class="dept-header">
+                <h3>Research and Content</h3>
+                <span class="dept-tag">DIV_03</span>
+              </div>
+              <p>
+                Deep-dive research into AI/ML, technical writing, and crafting educational content for the community.
+              </p>
+            </div>
+            <div class="dept-meta">
+              <div class="hod-info">
+                <div class="hod-avatar">?</div>
+                <div class="hod-text">
+                  <span class="hod-label">HOD</span>
+                  <span class="hod-name">—</span>
+                </div>
+              </div>
+              <div class="member-count">
+                <span class="member-num">0 Members</span>
+                <span class="member-dash">-</span>
+              </div>
+            </div>
+          </div>
     
 </html>
