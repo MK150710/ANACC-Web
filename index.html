@@ -571,5 +571,225 @@ model = <span class="cls">ANACCModel</span>()
               </div>
             </div>
           </div>
+    <!-- Department 4 -->
+          <div class="card dept-card">
+            <div class="dept-top">
+              <div class="dept-header">
+                <h3>Creative</h3>
+                <span class="dept-tag">DIV_04</span>
+              </div>
+              <p>
+                Graphic design, social media visuals, photography, video editing, and everything that makes ANACC look stunning.
+              </p>
+            </div>
+            <div class="dept-meta">
+              <div class="hod-info">
+                <div class="hod-avatar">?</div>
+                <div class="hod-text">
+                  <span class="hod-label">HOD</span>
+                  <span class="hod-name">—</span>
+                </div>
+              </div>
+              <div class="member-count">
+                <span class="member-num">0 Members</span>
+                <span class="member-dash">-</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> <!-- EVENTS, BLOG & PROJECTS HUB -->
+    <section id="events">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>Club Activity Feed</span>
+          </div>
+          <h2>Events, Blog &amp; Projects</h2>
+          <p>Explore upcoming hackathons, technical articles, and student-built prototypes from Tuesday zero-period sessions.</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="card info-card">
+            <span class="status-pill">⚡ Upcoming Events</span>
+            <h3 style="margin-top: 12px;">Workshops &amp; Hackathons</h3>
+            <p>Flagship coding competitions, AI bootcamps, and inter-school tech sprints curated by our Events/Activities team.</p>
+            <a href="https://instagram.com/amity_anacc" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Check Updates</a>
+          </div>
+
+          <div class="card info-card" id="blog">
+            <span class="status-pill">Blog</span>
+            <h3 style="margin-top: 12px;">Research &amp; Publications</h3>
+            <p>Deep-dive explainers on machine learning architectures, competitive programming, and student tech perspectives.</p>
+            <a href="#departments" class="btn btn-outline">Research Division</a>
+          </div>
+
+          <div class="card info-card" id="projects">
+            <span class="status-pill">Projects</span>
+            <h3 style="margin-top: 12px;">Zero-Period Builds</h3>
+            <p>Open-source software, neural models, UI/UX prototypes, and full-stack applications built in the senior computer lab.</p>
+            <a href="#home" class="btn btn-outline">Open Sandbox IDE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-dot"></span>
+            <span>ANACC</span>
+          </a>
+          <p>
+            Students meet every Tuesday in senior computer lab for discussions, workshops, and competitions.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact</h4>
+          <p>Follow &amp; DM us on Instagram:</p>
+          <a href="https://instagram.com/amity_anacc" target="_blank" rel="noopener noreferrer" class="footer-handle">@amity_anacc</a>
+          <p>Sector-44, Noida, UP</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 ANACC — Amity Noida AI &amp; CS Club. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme Toggle
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    htmlEl.classList.add('light');
+    themeToggle.textContent = '🌙';
     
+    themeToggle.addEventListener('click', () => {
+      const isDark = htmlEl.classList.toggle('dark');
+      htmlEl.classList.toggle('light', !isDark);
+      themeToggle.textContent = isDark ? '☀️' : '🌙';
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Sandbox IDE Tabs & Output
+    const codeFiles = {
+      'model.py': {
+        env: 'Environment: Python (AI & ML)',
+        output: '> Initialized AI Agent neural layer successfully.',
+        html: `<pre><span class="kw">import</span> torch
+<span class="kw">import</span> torch.nn <span class="kw">as</span> nn
+
+<span class="kw">class</span> <span class="cls">ANACCModel</span>(nn.Module):
+    <span class="kw">def</span> <span class="fn">__init__</span>(self, input_dim=<span class="num">128</span>, hidden_dim=<span class="num">256</span>):
+        <span class="fn">super</span>().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(input_dim, hidden_dim),
+            nn.ReLU(),
+            nn.Dropout(<span class="num">0.2</span>),
+            nn.Linear(hidden_dim, <span class="num">4</span>) <span class="cmt"># 4 Departments</span>
+        )
+        
+    <span class="kw">def</span> <span class="fn">forward</span>(self, x):
+        <span class="kw">return</span> self.net(x)
+
+<span class="cmt"># Training future tech leaders</span>
+model = <span class="cls">ANACCModel</span>()
+<span class="fn">print</span>(<span class="str">"Initialized AI Agent neural layer successfully."</span>)</pre>`
+      },
+      'contest.cpp': {
+        env: 'Environment: C++20 (Competitive Algo)',
+        output: '> Compiled contest.cpp [0.02s] — Ready for Tuesday Zero-Period.',
+        html: `<pre><span class="kw">#include</span> <span class="str">&lt;bits/stdc++.h&gt;</span>
+<span class="kw">using namespace</span> std;
+
+<span class="kw">int</span> <span class="fn">main</span>() {
+    ios::sync_with_stdio(<span class="kw">false</span>);
+    cin.tie(<span class="kw">nullptr</span>);
+
+    vector&lt;string&gt; divisions = {
+        <span class="str">"Events/Activities"</span>, <span class="str">"Product"</span>,
+        <span class="str">"Research and Content"</span>, <span class="str">"Creative"</span>
+    };
+    cout &lt;&lt; <span class="str">"ANACC Divisions Active: "</span> &lt;&lt; divisions.size() &lt;&lt; <span class="str">"\n"</span>;
+    <span class="kw">return</span> <span class="num">0</span>;
+}</pre>`
+      },
+      'app.tsx': {
+        env: 'Environment: React + TypeScript (Web)',
+        output: '> Vite dev server ready — @amity_anacc portal mounted.',
+        html: `<pre><span class="kw">import</span> React <span class="kw">from</span> <span class="str">'react'</span>;
+
+<span class="kw">export const</span> <span class="cls">ClubHub</span>: React.FC = () =&gt; {
+  <span class="kw">return</span> (
+    &lt;section className=<span class="str">"anacc-hub"</span>&gt;
+      &lt;h1&gt;Amity Noida AI &amp; CS Club&lt;/h1&gt;
+      &lt;p&gt;Meeting every Tuesday in Zero Period.&lt;/p&gt;
+    &lt;/section&gt;
+  );
+};</pre>`
+      },
+      'main.rs': {
+        env: 'Environment: Rust (Systems & Core)',
+        output: '> cargo run --release: ANACC Engine online at Sector-44, Noida.',
+        html: `<pre><span class="kw">fn</span> <span class="fn">main</span>() {
+    <span class="kw">let</span> club = <span class="str">"ANACC"</span>;
+    <span class="kw">let</span> departments = <span class="num">4</span>;
+    <span class="fn">println!</span>(
+        <span class="str">"{} runtime active with {} core divisions."</span>,
+        club, departments
+    );
+}</pre>`
+      }
+    };
+
+    const tabs = document.querySelectorAll('.ide-tab');
+    const codeArea = document.getElementById('ideCodeArea');
+    const envText = document.getElementById('ideEnvText');
+    const runBtn = document.getElementById('runCodeBtn');
+    const ideOutput = document.getElementById('ideOutput');
+    let currentFile = 'model.py';
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        currentFile = tab.dataset.file;
+        codeArea.innerHTML = codeFiles[currentFile].html;
+        envText.textContent = codeFiles[currentFile].env;
+        ideOutput.classList.remove('visible');
+      });
+    });
+
+    runBtn.addEventListener('click', () => {
+      ideOutput.textContent = codeFiles[currentFile].output;
+      ideOutput.classList.add('visible');
+    });
+  </script>
 </html>
